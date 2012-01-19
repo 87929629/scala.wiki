@@ -1,3 +1,3 @@
 Welcome to the scala wiki.
 
-[Git](/wiki/Git)
+[Git](https://github.com/scala/scala/wiki/Git)
