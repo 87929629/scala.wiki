@@ -1,1 +1,3 @@
-Welcome to the scala wiki!
+Welcome to the scala wiki.
+
+[Git](Git.md)
