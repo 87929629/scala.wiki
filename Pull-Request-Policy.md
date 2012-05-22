@@ -8,7 +8,7 @@ Your pull request should:
        you may not push new commits to fix the problem
        a commit is considered a unit of useful change and must thus pass the test suite
        (this way we stand a chance running git bisect later)
-  - be assigned to a reviewer (if you're not sure, see the list below or contact scala-internals)
+  - be assigned to one or more reviewers (if you're not sure, see the list below or contact scala-internals)
   - get the green light from the reviewer ("LGTM" -- looks good to me)
      - review feedback may be addressed by pushing new commits to the request,
        if these commits stand on their own
@@ -25,16 +25,17 @@ Please note: you are responsible for meeting these criteria  (reminding your rev
 * library (collections, concurrent): @axel22 (Aleksander Prokopec), @phaller (Philipp Haller)
 * specialisation: @axel22 (Aleksander Prokopec), @vladureche (Vlad Ureche)
 * named / default args, annotations, plugins: @lrytz (Lukas Rytz)
-* macros, reflection, manifests, string interpolation: @xeno-by (Eugene Burmako)
+* macros, reflection, manifests, string interpolation: @xeno-by (Eugene Burmako), @cvogt (Christopher Vogt)
 * type checker, inference: @odersky (Martin Odersky), @adriaanm (Adriaan Moors)
 * Language specification, value classes: @odersky (Martin Odersky)
 * new pattern matcher, implicit search: @adriaanm (Adriaan Moors)
-* partest, Continuations Plugin: @hallerp (Philipp Haller)
-* error handling, lazy vals: @hubertp (Hubert)
+* partest, Continuations Plugin: @phaller (Philipp Haller)
+* error handling, lazy vals: @hubertp (Hubert Plociniczak)
 * backend: @magarciaEPFL (Miguel Garcia), @gkossakowski (Grzegorz Kossakowski)
-* repl, compiler performance: @paulp (Paul Philips)
+* repl, compiler performance: @paulp (Paul Phillips)
 * swing: @ingoem (Ingo Maier)
 * scaladoc: @vladureche (Vlad Ureche)
 * optimizer: @vladureche (Vlad Ureche), @magarciaEPFL (Miguel Garcia)
 * build: @jsuereth (Josh Suereth)
 * random compiler bugs: @lrytz, @adriaanm, @hubertp
+* documentation: @heathermiller (Heather Miller)
