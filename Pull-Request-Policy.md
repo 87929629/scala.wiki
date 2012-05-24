@@ -39,3 +39,4 @@ Please note: you are responsible for meeting these criteria  (reminding your rev
 * build: @jsuereth (Josh Suereth)
 * random compiler bugs: @lrytz, @adriaanm, @hubertp
 * documentation: @heathermiller (Heather Miller)
+* cps: @TiarkRompf (Tiark Rompf)
