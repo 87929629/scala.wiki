@@ -35,7 +35,7 @@ Please note: you are responsible for meeting these criteria  (reminding your rev
 * new pattern matcher, implicit search: @adriaanm (Adriaan Moors)
 * partest, Continuations Plugin: @phaller (Philipp Haller)
 * error handling, lazy vals: @hubertp (Hubert Plociniczak)
-* backend: @magarciaEPFL (Miguel Garcia), @gkossakowski (Grzegorz Kossakowski)
+* backend: @magarciaEPFL (Miguel Garcia), @gkossakowski (Grzegorz Kossakowski), @dragos (Iulian Dragos)
 * repl, compiler performance: @paulp (Paul Phillips)
 * swing: @ingoem (Ingo Maier)
 * scaladoc: @vladureche (Vlad Ureche)
