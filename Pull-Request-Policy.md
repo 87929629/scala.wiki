@@ -2,6 +2,10 @@ Hi there, pull request submitter!
 
 Your pull request should:
   - (... have been discussed on scala-internals)
+  - consist of commits with impeccable commit messages
+    - [conventions](http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html)
+    - for a bug fix, the title must look like "SI-NNNN - don't crash when moon is in wrong phase"
+    - overall, think of the first line of the commit as a description of the action performed by the commit on the code base, so use the present tense -- that also makes them easy to reuse in release notes
   - merge cleanly
   - pass the test suite (checked automatically by the build bot)
      - if the build fails, the request will be closed without further ado
