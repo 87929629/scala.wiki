@@ -26,7 +26,7 @@ Please note: you are responsible for meeting these criteria  (reminding your rev
 
 ### List of reviewers by area:
 
-* library (collections, concurrent): @axel22 (Aleksander Prokopec), @phaller (Philipp Haller)
+* library: @phaller (Philipp Haller), @axel22 (Aleksander Prokopec -- concurrent & collection) 
 * specialisation: @axel22 (Aleksander Prokopec), @vladureche (Vlad Ureche), @dragos (Iulian Dragos)
 * named / default args, annotations, plugins: @lrytz (Lukas Rytz)
 * macros, reflection, manifests, string interpolation: @xeno-by (Eugene Burmako), @cvogt (Christopher Vogt)
