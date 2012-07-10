@@ -2,12 +2,16 @@ Hi there, pull request submitter!
 
 Your pull request should:
   - (... have been discussed on scala-internals)
+  - merge cleanly
   - consist of commits with impeccable commit messages
     - [conventions](http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html)
     - for a bug fix, the title must look like "SI-NNNN - don't crash when moon is in wrong phase"
     - overall, think of the first line of the commit as a description of the action performed by the commit on the code base, so use the present tense -- that also makes them easy to reuse in release notes
-  - merge cleanly
-  - pass the test suite (checked automatically by the build bot)
+  - come with a test-case (included in the same commit as the functional change), or explain in detail why it cannot be tested (discuss this on scala-internals first). The test itself should:
+    - be minimal, deterministic, stable (unaffected by irrelevant changes), easy to understand and review
+    - have minimal dependencies: a compiler bug should not depend on, e.g. the Scala library
+    - typically fail before your fix is applied (so we see that you are fixing a legitimate bug) and should obviously pass after your fix
+  - pass the test suite (checked automatically by the build bot, run `ant test-opt` locally to verify)
      - if the build fails, the request will be closed without further ado
        you may not push new commits to fix the problem
        a commit is considered a unit of useful change and must thus pass the test suite
