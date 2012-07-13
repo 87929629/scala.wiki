@@ -27,6 +27,11 @@ we will merge your changes.
 
 Please note: you are responsible for meeting these criteria  (reminding your reviewer, for example).
 
+### Pull request bot mechanics
+* most of this will be automated, but in the mean time, please consider the following:
+  * when you push new commits, please delete the comments with the old build results to avoid confusion (this will also trigger a new build, even though the bot detects this automatically)
+  * label the issue corresponding to your pull request (if you have permission) as 'tested' when the bot has reported on a successful build, 'reviewed' when everyone has LGTM'd
+  * 'PLS REBUILD ALL' will force the bot to rebuild (handy for spurious failures)
 
 ### List of reviewers by area:
 
