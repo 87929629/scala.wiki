@@ -1,5 +1,4 @@
-# What's new in Scala 2.11
-## Smaller
+# Smaller
 We're modularizing the standard library and the compiler to allow more selective use of Scala's features, and to facilitate contributions to more clearly delineated sub-projects.
 
 The library opens up along the following fault lines: scala-library, scala-xml, scala-parser-combinators, ... (TODO).
@@ -12,21 +11,21 @@ We're also slimming down by removing dead or deprecated code, and enabling futur
     - `scala.text`
     - TODO
 
-### XML
+## XML
 The package scala.xml has been moved out of scala-library.jar.
 To compile code that contains XML literals, add a dependency on scala-xml or your preferred alternative.
 
-## Faster
+# Faster
 Branch elimination through constant analysis #2214
 Improve performance of reflection SI-6638
 
-## Stronger
+# Stronger
 
-### Language
+## Language
 Case classes with > 22 parameters are now supported SI-7296
 Infer bounds of existential types SI-1786
 
-### REPL
+## REPL
   - @som-snytt added and improved several commands (:javap, :paste, :edit,...)
   - @folone and @eed3si9n contributed the `:kind` command to help to tell ground types from type constructors (#2340)
   - @rjolly made it possible to embed the repl as a JSR-166 Scripting Engine (#2206).
