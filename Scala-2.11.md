@@ -22,8 +22,8 @@ Improve performance of reflection SI-6638
 # Stronger
 
 ## Language
-Case classes with > 22 parameters are now supported SI-7296
-Infer bounds of existential types SI-1786
+  - Case classes with > 22 parameters are now supported SI-7296
+  - Infer bounds of existential types SI-1786
 
 ## REPL
   - @som-snytt added and improved several commands (:javap, :paste, :edit,...)
