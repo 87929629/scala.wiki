@@ -3,7 +3,7 @@ Hi there, pull request submitter!
 Your pull request should:
   - (... have been discussed on scala-internals)
   - merge cleanly
-  - consist of commits with impeccable commit messages
+  - consist of commits with messages that clearly state which problem this commit resolves and how
     - it should be stated in the active, present tense
     - its subject should be 60 characters or less
     - [conventions](http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html)
@@ -15,10 +15,8 @@ Your pull request should:
     - be minimal, deterministic, stable (unaffected by irrelevant changes), easy to understand and review
     - have minimal dependencies: a compiler bug should not depend on, e.g. the Scala library
     - typically fail before your fix is applied (so we see that you are fixing a legitimate bug) and should obviously pass after your fix
-  - pass the test suite (checked automatically by the build bot, run `ant test-opt` locally to verify)
-     - if the build fails, the request will be closed without further ado
-       you may not push new commits to fix the problem
-       a commit is considered a unit of useful change and must thus pass the test suite
+  - each commit must pass the test suite (checked automatically by the build bot by running approximately `ant test-opt`) 
+     - a commit is considered a unit of useful change and must thus pass the test suite
        (this way we stand a chance running git bisect later)
   - be assigned to one or more reviewers (if you're not sure, see the list below or contact scala-internals)
   - get the green light from the reviewer ("LGTM" -- looks good to me)
