@@ -19,6 +19,7 @@ Your pull request should:
      - a commit is considered a unit of useful change and must thus pass the test suite
        (this way we stand a chance running git bisect later)
   - be assigned to one or more reviewers (if you're not sure, see the list below or contact scala-internals)
+     - to assign a reviewer, add a "review by @reviewer" to your PR description. NOTE: it's best not to @mention in commit messages, as github pings you every time a commit with your @name on it shuffles through the system (even in other repos, on merges,...)
   - get the green light from the reviewer ("LGTM" -- looks good to me)
      - review feedback may be addressed by pushing new commits to the request,
        if these commits stand on their own
