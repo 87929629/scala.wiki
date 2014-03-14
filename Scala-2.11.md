@@ -1,4 +1,4 @@
-<!-- This page will soon move to the [docs site](http://docs.scala-lang.org/scala/2.11/). -->
+<!-- This has moved to the [docs site](http://docs.scala-lang.org/overviews/core/scala-2.11.html), but pre-release versions of Scala 2.11.0 refer to this url -->
 
 <!-- the following section is linked to by the corresponding error message in scalac -->
 # XML
